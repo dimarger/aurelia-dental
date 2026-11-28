@@ -23,7 +23,7 @@ export default function BookingForm({ doctor }) {
 
   return (
     <form className="booking-form" onSubmit={submit}>
-      {success && <div className="success" role="status">{t.sendSuccess}</div>}
+      {success && <div className="success" role="status">{lang === 'ru' ? 'Демо завершено. Тестовая заявка обработана в браузере.' : 'Demo complete. Your sample request was processed in this browser.'}</div>}
       {error && <div className="error" role="alert">{error}</div>}
       <div className="form-row"><label>First name<input name="firstName" autoComplete="given-name" required /></label><label>Last name<input name="lastName" autoComplete="family-name" required /></label></div>
       <div className="form-row"><label>Phone<input name="phone" type="tel" autoComplete="tel" required /></label><label>Email<input name="email" type="email" autoComplete="email" required /></label></div>

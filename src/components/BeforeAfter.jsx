@@ -12,7 +12,7 @@ export default function BeforeAfter() {
   const item = cases[active];
   return (
     <section className="section-pad results-section" aria-labelledby="results-title">
-      <div className="section-heading split"><div><span className="eyebrow">Results</span><h2 id="results-title">Subtle, aesthetic outcomes.</h2></div><p>Examples focus on natural-looking changes and individual planning rather than exaggerated promises.</p></div>
+      <div className="section-heading split"><div><span className="eyebrow">Gallery</span><h2 id="results-title">Photo comparison demo</h2></div><p>Move the slider to compare illustrative photographs. These images demonstrate the interface.</p></div>
       <div className="results-grid">
         <div className="ba-card">
           <div className="ba-slider" style={{ '--pos': `${position}%` }}>

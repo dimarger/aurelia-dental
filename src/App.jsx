@@ -23,7 +23,7 @@ export default function App() {
 
   useEffect(() => {
     document.documentElement.lang = lang;
-    document.title = lang === 'en' ? 'Aurelia Dental | Private Dental Clinic' : 'Aurelia Dental | Частная стоматологическая клиника';
+    document.title = lang === 'en' ? 'Aurelia Dental | Dental Website Demo' : 'Aurelia Dental | Демо сайта стоматологии';
   }, [lang]);
 
   return (
